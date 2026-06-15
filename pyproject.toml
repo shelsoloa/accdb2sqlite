@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "accdb2sqlite"
+version = "0.1.0"
+description = "Convert Microsoft Access .accdb files to SQLite using the Jackcess Java library"
+authors = []
+readme = "README.md"
+packages = [{include = "accdb_to_sqlite.py"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+jpype1 = "^1.5"
+click = "^8.1"
+
+[tool.poetry.scripts]
+accdb2sqlite = "accdb_to_sqlite:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
